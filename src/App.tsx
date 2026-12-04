@@ -1,35 +1,36 @@
-import { Cta } from './sections/Cta'
-import { Faq } from './sections/Faq'
-import { Features } from './sections/Features'
+import { MotionConfig } from 'motion/react'
+
+import { FilmOverlay } from './components/FilmOverlay'
+import { Marquee } from './components/Marquee'
+import { About } from './sections/About'
 import { Footer } from './sections/Footer'
 import { Hero } from './sections/Hero'
-import { LogoCloud } from './sections/LogoCloud'
-import { Metrics } from './sections/Metrics'
+import { Media } from './sections/Media'
 import { Nav } from './sections/Nav'
-import { Pricing } from './sections/Pricing'
-import { Showcase } from './sections/Showcase'
-import { Steps } from './sections/Steps'
-import { Testimonials } from './sections/Testimonials'
+import { Socials } from './sections/Socials'
+import { brand, socials } from './content'
 
-// The page is a stack of independent sections. Remove or reorder freely;
-// copy for each lives in src/content.ts.
+const ticker = [
+  ...socials.items.map((social) => social.name),
+  brand.community,
+  'Ranked chaos',
+  'Clutch plays',
+  'Chill vibes',
+]
+
 export function App() {
   return (
-    <>
+    <MotionConfig reducedMotion="user">
+      <FilmOverlay />
       <Nav />
       <main>
         <Hero />
-        <LogoCloud />
-        <Features />
-        <Steps />
-        <Showcase />
-        <Metrics />
-        <Testimonials />
-        <Pricing />
-        <Faq />
-        <Cta />
+        <Marquee items={ticker} />
+        <Socials />
+        <Media />
+        <About />
       </main>
       <Footer />
-    </>
+    </MotionConfig>
   )
 }

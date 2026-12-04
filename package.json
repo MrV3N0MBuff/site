@@ -1,5 +1,5 @@
 {
-  "name": "saas-landing",
+  "name": "mrv3n0m-links",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -7,11 +7,9 @@
     "dev": "vite --host 0.0.0.0",
     "build": "vite build && node scripts/postbuild.mjs",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit",
-    "test": "bun test tests"
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "hono": "^4.13.0",
     "lucide-react": "^1.60.0",
     "motion": "^14.4.0",
     "react": "^19.2.0",

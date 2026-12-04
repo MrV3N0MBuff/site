@@ -6,3 +6,10 @@ dist
 !.dev.vars.example
 .DS_Store
 *.log
+
+# local dev server scratch
+dev.log
+dev.pid
+
+# verification screenshots
+artifacts/

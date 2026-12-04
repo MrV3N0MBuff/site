@@ -1,245 +1,189 @@
-// All copy lives here so the page can be re-themed for a product without
-// touching layout. Sections read from this file; remove a section by deleting
-// it from App.tsx.
+// Every string, link and number on the page. Data is from MrV3N0M_'s public
+// profiles (Twitch, YouTube, TikTok, Instagram, Discord) as of Dec 2026.
 
 export const brand = {
-  name: 'Your Company',
-  tagline: 'The calm workspace for teams that ship',
+  name: 'MrV3N0M_',
+  handle: '@mrv3n0m_',
+  community: 'Venom crew',
+  location: 'Netherlands',
+}
+
+export const links = {
+  twitch: 'https://www.twitch.tv/mrv3n0m_',
+  twitchClips: 'https://www.twitch.tv/mrv3n0m_/clips',
+  twitchVideos: 'https://www.twitch.tv/mrv3n0m_/videos',
+  youtube: 'https://www.youtube.com/@MrV3N0M',
+  youtubeVideos: 'https://www.youtube.com/@MrV3N0M/videos',
+  youtubeShorts: 'https://www.youtube.com/@MrV3N0M/shorts',
+  tiktok: 'https://www.tiktok.com/@mrv3n0m_',
+  instagram: 'https://www.instagram.com/mrv3n0m_/',
+  discord: 'https://discord.gg/m78jatap3h',
 }
 
 export const nav = {
   links: [
-    { label: 'Product', href: '#features' },
-    { label: 'How it works', href: '#how' },
-    { label: 'Customers', href: '#customers' },
-    { label: 'Pricing', href: '#pricing' },
+    { label: 'Socials', href: '#socials' },
+    { label: 'Media', href: '#media' },
+    { label: 'About', href: '#about' },
   ],
-  signIn: { label: 'Sign in', href: '#' },
-  cta: { label: 'Get started', href: '#cta' },
+  primary: { label: 'Watch on Twitch', href: links.twitch },
+  secondary: { label: 'Discord', href: links.discord },
 }
 
 export const hero = {
-  badge: 'Now in public beta',
-  title: ['Plan, build and ship', 'from one calm place'],
-  highlight: 'calm',
+  badge: 'Venom crew · Netherlands',
+  title: 'MrV3N0M',
+  highlight: '_',
+  subtitle: 'Gaming, ranked chaos, clutch plays, and chill vibes.',
   description:
-    'Bring roadmaps, work and conversations together. Fewer tabs, fewer meetings, and a team that always knows what matters this week.',
-  primary: { label: 'Start for free', href: '#cta' },
-  secondary: { label: 'See how it works', href: '#how' },
-  footnote: 'Free for up to 10 people. No card required.',
+    'Streaming on Twitch, clipped up for YouTube, TikTok and Instagram, and always one message away in Discord. Pick a platform and stay a while.',
+  primary: { label: 'Watch on Twitch', href: links.twitch },
+  secondary: { label: 'Join the Discord', href: links.discord },
+  // Copy for the channel card beside the hero.
+  channel: {
+    handle: '@mrv3n0m_',
+    activity: 'Rocket League · ranked',
+    country: 'NL',
+    status: '2.1K+ on Twitch · 63 YouTube videos',
+  },
 }
 
-export const logos = ['Northwind', 'Vertex', 'Lumen', 'Halcyon', 'Fathom', 'Orbital', 'Meridian', 'Quill']
-
-export const features = {
-  eyebrow: 'Everything in one place',
-  title: 'Built for the way modern teams work',
-  description: 'Each part is simple on its own. Together they replace a stack of tools.',
-  items: [
-    {
-      key: 'collab',
-      title: 'Work together in real time',
-      description: 'Presence, cursors and comments on every document and board.',
-      span: 2,
-    },
-    {
-      key: 'automation',
-      title: 'Automate the busywork',
-      description: 'Route, assign and notify with rules you write in plain language.',
-      span: 1,
-    },
-    {
-      key: 'analytics',
-      title: 'See progress at a glance',
-      description: 'Live dashboards that update as the work moves.',
-      span: 1,
-    },
-    {
-      key: 'integrations',
-      title: 'Connects to your stack',
-      description: 'GitHub, Slack, Figma, Linear and 60 more, ready in a click.',
-      span: 2,
-    },
-  ],
-}
-
-export const steps = {
-  eyebrow: 'How it works',
-  title: 'Up and running before lunch',
-  items: [
-    {
-      title: 'Import what you have',
-      description: 'Bring projects from Jira, Notion or a spreadsheet. We keep the history.',
-    },
-    {
-      title: 'Shape the week',
-      description: 'Turn goals into a short, visible plan everyone can see and own.',
-    },
-    {
-      title: 'Ship and learn',
-      description: 'Updates write themselves from the work. Review, adjust, repeat.',
-    },
-  ],
-}
-
-export const showcase = {
-  eyebrow: 'One workspace, many views',
-  title: 'The same work, seen your way',
-  tabs: [
-    {
-      key: 'inbox',
-      title: 'Inbox',
-      description: 'A single stream of what needs you, ordered by what matters.',
-    },
-    {
-      key: 'board',
-      title: 'Board',
-      description: 'Drag work across stages. Limits and owners stay visible.',
-    },
-    {
-      key: 'report',
-      title: 'Reports',
-      description: 'Velocity, cycle time and risk without building a spreadsheet.',
-    },
-  ],
-}
-
-export const metrics = [
-  { value: 12000, suffix: '+', label: 'Teams on the platform' },
-  { value: 4.9, decimals: 1, label: 'Average rating' },
-  { value: 38, suffix: '%', label: 'Fewer status meetings' },
-  { value: 99.99, decimals: 2, suffix: '%', label: 'Uptime last 12 months' },
+// Rounded figures: they stay honest for longer than a precise snapshot.
+export const stats = [
+  { value: '2.1K+', label: 'Twitch followers' },
+  { value: '37K+', label: 'YouTube views' },
+  { value: '63', label: 'Videos uploaded' },
+  { value: '5', label: 'Platforms' },
 ]
 
-export const testimonials = {
-  eyebrow: 'Customers',
-  title: 'Teams that switched rarely go back',
+export const socials = {
+  eyebrow: 'All the socials',
+  title: 'Find the stream wherever you are',
+  description: 'mrv3n0m_ on Twitch, TikTok and Instagram — the same channel everywhere. Follow the one you actually use.',
   items: [
     {
-      quote:
-        'We replaced four tools in a week. The surprising part was how quiet it felt afterwards. People actually know what to work on.',
-      name: 'Maya Chen',
-      role: 'Head of Operations, Northwind',
-      hue: 250,
+      key: 'twitch',
+      name: 'Twitch',
+      handle: 'mrv3n0m_',
+      href: links.twitch,
+      stat: '2.1K+ followers',
+      note: 'Live streams, ranked chaos and clutch plays',
+      color: '#a970ff',
+      featured: true,
+      action: 'Watch the stream',
     },
     {
-      quote: 'The automations alone saved our team a full day every week. Set them up once and forget they exist.',
-      name: 'Daniel Okafor',
-      role: 'Engineering Manager, Vertex',
-      hue: 170,
+      key: 'youtube',
+      name: 'YouTube',
+      handle: '@MrV3N0M',
+      href: links.youtube,
+      stat: '63 videos · 37K+ views',
+      note: 'Highlights, intros and Rocket League clips',
+      color: '#ff4d4d',
+      featured: true,
+      action: 'Subscribe',
     },
     {
-      quote: 'I open it, I see the week, I close it. That is the whole review. It is the first planning tool I do not resent.',
-      name: 'Sofia Marin',
-      role: 'Product Lead, Lumen',
-      hue: 20,
+      key: 'tiktok',
+      name: 'TikTok',
+      handle: '@mrv3n0m_',
+      href: links.tiktok,
+      stat: 'Short clips',
+      note: 'Short clips and stream moments',
+      color: '#25f4ee',
+      action: 'See the clips',
     },
     {
-      quote: 'Reports used to take me half a Friday. Now leadership reads a live page and asks better questions.',
-      name: 'Jonas Weber',
-      role: 'Director of Delivery, Halcyon',
-      hue: 300,
+      key: 'instagram',
+      name: 'Instagram',
+      handle: '@mrv3n0m_',
+      href: links.instagram,
+      stat: 'Reels & edits',
+      note: 'Reels, edits and behind the scenes',
+      color: '#f472b6',
+      action: 'Follow',
     },
     {
-      quote: 'Onboarding new hires went from two weeks of context to two days. Everything they need is already in the workspace.',
-      name: 'Priya Natarajan',
-      role: 'VP Engineering, Fathom',
-      hue: 120,
-    },
-    {
-      quote: 'Fast, focused and thoughtfully designed. It gets out of the way, which is the highest compliment I can give software.',
-      name: 'Lucas Ferreira',
-      role: 'Founder, Orbital',
-      hue: 40,
+      key: 'discord',
+      name: 'Discord',
+      handle: "MrV3N0M's Community",
+      href: links.discord,
+      stat: 'Community server',
+      note: 'Chat between streams, clips and squad-ups',
+      color: '#7c8cff',
+      action: 'Join the server',
     },
   ],
 }
 
-export const pricing = {
-  eyebrow: 'Pricing',
-  title: 'Simple pricing that grows with you',
-  description: 'Start free. Upgrade when the team does.',
-  yearlyNote: 'Two months free',
-  tiers: [
-    {
-      name: 'Starter',
-      monthly: 0,
-      yearly: 0,
-      description: 'For small teams getting organised.',
-      cta: 'Start for free',
-      features: ['Up to 10 people', 'Unlimited projects', 'Boards and docs', 'Community support'],
-    },
-    {
-      name: 'Team',
-      monthly: 12,
-      yearly: 10,
-      description: 'For teams that need automation and reporting.',
-      cta: 'Start a 14 day trial',
-      popular: true,
-      features: [
-        'Everything in Starter',
-        'Automations and rules',
-        'Live reports and goals',
-        'Guests and client access',
-        'Priority support',
-      ],
-    },
-    {
-      name: 'Business',
-      monthly: 24,
-      yearly: 20,
-      description: 'For organisations with security needs.',
-      cta: 'Talk to sales',
-      features: ['Everything in Team', 'SSO and SCIM', 'Audit log and data residency', 'Custom roles', 'Dedicated success manager'],
-    },
-  ],
-}
-
-export const faq = {
-  title: 'Questions, answered',
+export const media = {
+  eyebrow: 'Latest from the channel',
+  title: 'Clips, highlights and clutch plays',
+  description:
+    'Fresh from the stream. New clips land on YouTube, TikTok and Instagram most weeks.',
+  featured: {
+    title: 'MrV3N0M_ Intro',
+    kind: 'Channel intro · 0:15',
+    id: 'eIg7trIRYIk',
+    href: 'https://www.youtube.com/watch?v=eIg7trIRYIk',
+    thumb: '/media/intro.jpg',
+  },
   items: [
     {
-      q: 'Can I import from the tools we already use?',
-      a: 'Yes. One-click importers cover Jira, Asana, Trello, Notion and Linear, and CSV import covers everything else. Comments, attachments and history come along.',
+      title: 'Beat drop ➜ clean finish ⚽💥',
+      kind: 'Rocket League clip · 0:19',
+      id: 'E0bUALFZNDc',
+      href: 'https://www.youtube.com/watch?v=E0bUALFZNDc',
+      thumb: '/media/rocket-league.jpg',
     },
     {
-      q: 'Is there a free plan?',
-      a: 'The Starter plan is free for up to 10 people with unlimited projects. It is not a trial and it does not expire.',
+      title: 'More clips, full sessions',
+      kind: 'Twitch VODs & highlights',
+      id: '',
+      href: links.twitchVideos,
+      thumb: '',
     },
-    {
-      q: 'How does billing work for guests?',
-      a: 'Guests and clients are free on Team and Business plans. You only pay for members who can edit.',
-    },
-    {
-      q: 'Where is my data stored?',
-      a: 'In the region you choose at signup, encrypted at rest and in transit. Business plans can pin data to the EU or US.',
-    },
-    {
-      q: 'Can I cancel at any time?',
-      a: 'Yes. Downgrade or cancel from your billing settings and your workspace stays readable forever.',
-    },
-    {
-      q: 'Do you offer discounts for startups or nonprofits?',
-      a: 'We do. Eligible startups get the Team plan free for a year, and nonprofits get 50% off every plan.',
-    },
+  ],
+  channels: [
+    { label: 'Twitch clips', href: links.twitchClips, note: 'Best moments, clipped by chat' },
+    { label: 'Twitch videos', href: links.twitchVideos, note: 'Past broadcasts & highlights' },
+    { label: 'YouTube videos', href: links.youtubeVideos, note: 'All 63 uploads' },
+    { label: 'YouTube Shorts', href: links.youtubeShorts, note: 'Quick hits' },
+    { label: 'Instagram Reels', href: links.instagram, note: 'Edits and stream moments' },
   ],
 }
 
-export const cta = {
-  title: 'Give your team a calmer week',
-  description: 'Join thousands of teams planning and shipping from one place.',
-  placeholder: 'you@company.com',
-  button: 'Get early access',
-  success: 'Demo complete. No subscription was saved.',
+export const about = {
+  eyebrow: 'About',
+  title: 'A venom-green channel, built on ranked chaos',
+  paragraphs: [
+    'MrV3N0M_ streams gaming — ranked chaos, clutch plays and chill vibes, in his own words. Sessions turn into Rocket League highlights and clips that land on YouTube, TikTok and Instagram shortly after.',
+    'Behind the stream is the venom crew: a Discord community that keeps chatting between sessions, shares the best clips and fills the chat when the stream is offline.',
+  ],
+  facts: [
+    { label: 'Streaming on', value: 'Twitch' },
+    { label: 'Based in', value: 'Netherlands' },
+    { label: 'On YouTube since', value: 'Sep 2020' },
+    { label: 'Rocket League', value: 'Ranked chaos' },
+    { label: 'Community', value: 'Venom crew' },
+    { label: 'Handle everywhere', value: 'mrv3n0m_' },
+  ],
+  cta: {
+    title: 'The chat is better with you in it',
+    description: 'Join the venom crew on Discord, or catch the next stream live on Twitch.',
+    primary: { label: 'Join the Discord', href: links.discord },
+    secondary: { label: 'Follow on Twitch', href: links.twitch },
+  },
 }
 
 export const footer = {
-  blurb: 'A calm workspace for teams that ship.',
-  columns: [
-    { title: 'Product', links: ['Features', 'Integrations', 'Changelog', 'Pricing', 'Security'] },
-    { title: 'Company', links: ['About', 'Careers', 'Blog', 'Press', 'Contact'] },
-    { title: 'Resources', links: ['Docs', 'Guides', 'Templates', 'Community', 'Status'] },
-    { title: 'Legal', links: ['Privacy', 'Terms', 'Cookies', 'Licenses'] },
+  blurb: 'Streams, clips and socials for MrV3N0M_ — gaming, ranked chaos and chill vibes.',
+  platforms: [
+    { label: 'Twitch', href: links.twitch },
+    { label: 'YouTube', href: links.youtube },
+    { label: 'TikTok', href: links.tiktok },
+    { label: 'Instagram', href: links.instagram },
+    { label: 'Discord', href: links.discord },
   ],
-  legal: `© ${new Date().getFullYear()} Your Company, Inc.`,
+  legal: `© ${new Date().getFullYear()} MrV3N0M_. All streams, videos and clips belong to their creator.`,
 }

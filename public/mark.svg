@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="MrV3N0M_ mark">
+  <defs>
+    <linearGradient id="venom" x1="10" y1="10" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b7ffd6"/>
+      <stop offset="0.52" stop-color="#4dff9b"/>
+      <stop offset="1" stop-color="#b6ff3c"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 11h13.6l10.4 28.4L42.4 11H56L35.6 56h-7.2L8 11Z" fill="url(#venom)"/>
+</svg>
