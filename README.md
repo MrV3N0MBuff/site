@@ -3,6 +3,9 @@
 A single-page site for the streamer MrV3N0M_: every platform in one place, the
 latest clips, and the story behind the channel.
 
+- Live site: https://mrv3n0m-streams-clips-and-socials-9ttmy6.freebuff.site
+- Source: https://github.com/MrV3N0MBuff/site
+
 - `src/content.ts` holds every link, stat and piece of copy. Start there.
 - `src/sections/*` are the page sections; `src/App.tsx` stacks them.
 - `src/styles.css` holds the design tokens (venom-green palette, radii, fonts,
