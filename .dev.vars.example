@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local development (that file is gitignored).
+# Optional: without these, /api/live uses DecAPI's uptime mirror instead of
+# Twitch Helix. On the deployed Site, set the same two names as secrets.
+TWITCH_CLIENT_ID=
+TWITCH_CLIENT_SECRET=

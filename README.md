@@ -18,6 +18,16 @@ bun run dev        # http://localhost:5173 (Vite + the Worker in workerd)
 bun run build      # dist/client (assets) + dist/mrv3n0m_links/index.js (Worker)
 ```
 
+## Live status
+
+`/api/live` reports whether the channel is streaming right now. It asks Twitch
+Helix when `TWITCH_CLIENT_ID` and `TWITCH_CLIENT_SECRET` are configured, and
+falls back to DecAPI's public uptime mirror when they are not — or when Twitch
+errors — so the live pill never depends on one source. Add both names as secrets
+on the deployed Site to switch to the official API; for local work put them in an
+untracked `.dev.vars` (see `.dev.vars.example`). The response shape is stable:
+`{ live, uptime, startedAt, source, checkedAt }`.
+
 ## Deploy with Freebuff Sites
 
 `deploy.json` already points at the build output. After `bun run build`, deploy
