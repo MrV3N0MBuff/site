@@ -3,3 +3,10 @@
 # Twitch Helix. On the deployed Site, set the same two names as secrets.
 TWITCH_CLIENT_ID=
 TWITCH_CLIENT_SECRET=
+
+# Link click counts. Supabase project suhphpjkiwekxvbwkhrh (eu-west-1).
+# Dashboard -> Project Settings -> API: copy the Project URL and the public
+# "anon" key. The anon key is meant to ship to browsers; Row Level Security
+# keeps it read-only, and a click only goes through record_click().
+SUPABASE_URL=https://suhphpjkiwekxvbwkhrh.supabase.co
+SUPABASE_ANON_KEY=

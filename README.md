@@ -31,6 +31,27 @@ on the deployed Site to switch to the official API; for local work put them in a
 untracked `.dev.vars` (see `.dev.vars.example`). The response shape is stable:
 `{ live, uptime, startedAt, source, checkedAt }`.
 
+## Link click counts
+
+`/api/clicks` counts how often each platform card is pressed. The counts live in
+the Supabase project `suhphpjkiwekxvbwkhrh` (eu-west-1), table
+`public.link_clicks`. Anon may read the table and may add exactly one click
+through `record_click(slug)`; it cannot write the table directly.
+
+- `GET /api/clicks` → `{ counts: { twitch: 3, youtube: 1, … } }`
+- `POST /api/clicks` with `{"slug":"twitch"}` → `{ slug, clicks }`
+- `src/lib/clicks.ts` sends that POST when a card is pressed. A failed send
+  never blocks the link.
+- Allowed slugs: `twitch`, `youtube`, `tiktok`, `instagram`, `discord`.
+
+Set `SUPABASE_URL` and `SUPABASE_ANON_KEY` in an untracked `.dev.vars` for local
+work, and as secrets on the deployed Site. The anon key is meant to be public;
+Row Level Security keeps it read-only. Without both names, the route answers
+`503 clicks_not_configured` and the site still works.
+
+The whole stack is free: Supabase Free (500 MB, 2 active projects), Cloudflare
+Workers Free (100,000 requests a day), Freebuff Sites for hosting.
+
 ## Deploy with Freebuff Sites
 
 `deploy.json` already points at the build output. After `bun run build`, deploy

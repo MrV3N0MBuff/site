@@ -6,6 +6,7 @@ import { Reveal } from '../components/Reveal'
 import { SectionHeading } from '../components/SectionHeading'
 import { socials } from '../content'
 import { cx } from '../lib/cx'
+import { trackClick } from '../lib/clicks'
 
 export function Socials() {
   return (
@@ -26,6 +27,7 @@ export function Socials() {
                 href={item.href}
                 target="_blank"
                 rel="noreferrer"
+                onClick={() => trackClick(item.key)}
                 className={cx(
                   'group relative flex h-full flex-col overflow-hidden rounded-card border border-line bg-surface/60 p-6 backdrop-blur-sm transition-colors duration-300',
                   'hover:border-white/[0.14] hover:bg-surface-2/70',
